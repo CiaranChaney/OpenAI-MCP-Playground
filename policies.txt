@@ -1,0 +1,95 @@
+Acme Research & Solutions — Company Policies (Fictional)
+
+Document version: 1.0
+Effective date: 2025-11-10
+
+This compiled policies document is a fictional example intended for testing and demo purposes only. It contains consolidated, high-level policies covering privacy, acceptable use, security, data retention, incident response, and employee conduct.
+
+1. Purpose and Scope
+This document establishes baseline policies that govern how Acme Research & Solutions ("the Company") handles information, systems, and employee conduct. It applies to all employees, contractors, vendors, and partners who access Company systems or data.
+
+2. Privacy and Data Protection
+2.1 Personal Data Collection
+The Company collects personal data only for legitimate business purposes. Examples include employee payroll, client contact information, and minimal identifying information needed for project delivery.
+
+2.2 Data Minimization and Use
+Only the minimum necessary personal data will be collected and processed. Personal data will be used solely for the purposes described at collection and in accordance with applicable law.
+
+2.3 Data Subject Rights
+The Company will respond to data subject requests (access, correction, deletion) within a reasonable timeframe and will maintain transparent notices about processing activities.
+
+3. Acceptable Use
+3.1 Computer and Network Use
+Company computing resources are to be used for business purposes. Limited personal use is permitted provided it does not interfere with work, security, or violate any policy or law.
+
+3.2 Prohibited Activities
+Prohibited activities include unauthorized access attempts, installing unapproved software, using resources for illegal activities, sharing credentials, or attempting to bypass security controls.
+
+3.3 Remote Work and BYOD
+Employees who use personal devices to connect to Company systems must register those devices and use approved security software (antivirus, up-to-date OS). The Company reserves the right to require device enrollment in mobile device management (MDM) when necessary.
+
+4. Information Classification and Handling
+4.1 Classification Levels
+ - Public: Information approved for public release.
+ - Internal: Non-sensitive business information.
+ - Confidential: Sensitive business, client, or employee data requiring restricted access.
+
+4.2 Handling Requirements
+Confidential information must be stored in approved systems with access controls and encrypted at rest and in transit when possible. Classification labels should be applied by data owners.
+
+5. Access Control and Authentication
+5.1 Principle of Least Privilege
+Access to systems and data is provisioned at the minimum level necessary for job responsibilities and is reviewed periodically.
+
+5.2 Multi-Factor Authentication
+MFA is required for all remote access to Company production systems, administrative accounts, and any third-party service that supports it.
+
+6. Security and Incident Response
+6.1 Security Awareness
+Employees will receive periodic security training that covers phishing, password hygiene, social engineering, and reporting suspicious activity.
+
+6.2 Incident Reporting
+All employees must promptly report security incidents or suspected data breaches to the Security Team via the incident reporting channel. The Security Team will triage, contain, and remediate incidents according to the Incident Response Playbook.
+
+6.3 Incident Response Playbook (Summary)
+ - Detect: Identify and validate the incident.
+ - Contain: Limit scope and impact.
+ - Eradicate: Remove root cause and malicious artifacts.
+ - Recover: Restore systems and validate integrity.
+ - Review: Conduct post-incident review and apply lessons learned.
+
+7. Data Retention and Disposal
+7.1 Retention Periods
+Data retention is defined by type and regulatory requirements. As a baseline: employee records — 7 years; project financials — 10 years; routine business communications — 2 years unless flagged.
+
+7.2 Secure Disposal
+When data reaches its retention end, it will be securely deleted or destroyed in a way appropriate to its classification (secure wipe for electronic media, shredding for paper).
+
+8. Vendor and Third-Party Management
+Third parties that process Company data must undergo a due-diligence review and sign a data processing agreement where required. Vendors must meet the Company’s minimum security requirements.
+
+9. Software Development and Change Management
+9.1 Secure Development
+Developers must follow secure coding guidelines, use code review and static analysis tools where appropriate, and avoid hard-coding secrets in repositories.
+
+9.2 Change Control
+Changes to production systems must follow an approved change management process including testing, peer review, and rollback plans.
+
+10. Acceptable Content and Code of Conduct
+The Company expects all personnel to act professionally and respectfully. Harassment, discrimination, or abusive behavior is not tolerated. Professional standards apply to communications, collaboration tools, and public representation of the Company.
+
+11. Enforcement and Exceptions
+Violations of these policies may result in disciplinary action up to and including termination. Exceptions may be granted only by designated policy owners and must be documented and time-limited.
+
+12. Ownership and Review
+Policy owner: Chief Security Officer (CSO)
+This policy will be reviewed at least annually or when significant organizational, regulatory, or technological changes occur.
+
+Appendix A — Contact Information (Fictional)
+Security Team: security@acme-research.example
+Privacy Officer: privacy@acme-research.example
+HR: hr@acme-research.example
+
+--- End of Document ---
+
+Note: This document is entirely fictional and created for testing and demo ingestion into a vector store. Do not treat its contents as real company policy.
